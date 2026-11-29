@@ -90,7 +90,9 @@ python tools\make_data.py <bans.db> data\bans.tsv.gz
 # 车辆名称（客户端本地化）
 python tools\make_vehicle_names.py "D:\World_of_Tanks_CN\res\text\lc_messages" data\vehicles.tsv.gz
 ```
+## 下载
 
+[最新版本 Releases](https://github.com/LanceGarfield/wot-stats-viewer/releases)
 
 
 
