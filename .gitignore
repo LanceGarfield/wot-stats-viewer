@@ -1,0 +1,9 @@
+dist/
+build_pkg/
+test/
+tools/.tmp/
+*.log
+data/replay_cache.bin.gz
+*.tmp
+.vs/
+.vscode/
